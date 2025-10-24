@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FC Barcelona — Landing Fan</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <header class="site-header" role="banner">
+      <div class="container header-inner">
+        <a href="#" class="logo" aria-label="Ir al inicio">
+          <!-- Usar imagen PNG/JPG si está disponible; si falla, usar el SVG como fallback -->
+          <img src="assets/barcelona.webp" alt="Escudo" class="crest-img" onerror="this.onerror=null;this.src='assets/crest.svg'" />
+          <span class="brand-text">FC BARCELONA</span>
+        </a>
+
+        <nav id="main-nav" class="nav" role="navigation" aria-label="Menú principal">
+          <a href="#about">Sobre</a>
+          <a href="#players">Jugadores</a>
+          <a href="#tickets">Entradas</a>
+          <a href="#newsletter" class="btn-outline">Fan Club</a>
+        </nav>
+
+        <button id="nav-toggle" class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="container hero-inner">
+          <h1 class="hero-title">Visca el Barça</h1>
+          <p class="lead">Una landing ligera para fans — noticias, entradas y comunidad.</p>
+          <div class="hero-ctas">
+            <a class="btn primary" href="#tickets">Comprar entradas</a>
+            <a class="btn" href="#newsletter">Suscribirme</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="container section">
+        <h2>Sobre el club</h2>
+        <p>Fútbol, historia y una afición única. Esta página es una demo no oficial inspirada en los colores blaugrana.</p>
+        <div class="features">
+          <article class="card">
+            <h3>Historia</h3>
+            <p>Un club con tradición, éxitos y una comunidad global de seguidores.</p>
+          </article>
+          <article class="card">
+            <h3>Partidos</h3>
+            <p>Calendario y resúmenes de los encuentros más importantes.</p>
+          </article>
+          <article class="card">
+            <h3>Eventos</h3>
+            <p>Encuentros de fans, promociones y actividades locales.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="players" class="container section dark">
+        <h2>Jugadores</h2>
+        <div class="players">
+          <article class="player">
+            <div class="avatar">AR</div>
+            <h4>Jugador A</h4>
+            <p>Delantero</p>
+          </article>
+          <article class="player">
+            <div class="avatar">BC</div>
+            <h4>Jugador B</h4>
+            <p>Centrocampista</p>
+          </article>
+          <article class="player">
+            <div class="avatar">CD</div>
+            <h4>Jugador C</h4>
+            <p>Defensa</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="newsletter" class="container section">
+        <h2>Boletín</h2>
+        <p>Suscríbete y recibe las novedades directamente en tu correo.</p>
+        <form id="newsletter-form" class="newsletter-form" novalidate>
+          <label for="email" class="visually-hidden">Correo electrónico</label>
+          <input type="email" id="email" name="email" placeholder="tu@correo.com" required />
+          <button type="submit" class="btn primary">Suscribirme</button>
+        </form>
+        <p id="form-msg" class="form-msg" aria-live="polite"></p>
+      </section>
+
+      <section id="tickets" class="container section small dark">
+        <h2>Entradas</h2>
+        <p>Compra entradas para el siguiente partido en el Camp Nou (demo).</p>
+        <a class="btn btn-outline" href="#">Ver calendario</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>FC BARCELONA</p>
+        <p>© <span id="year"></span></p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
